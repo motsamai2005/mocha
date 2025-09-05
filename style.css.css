@@ -1,0 +1,48 @@
+body{
+display: grid;
+	background-color: #fofff0;
+	margin-left:150px ;
+margin-right:150px ;
+margin-top:100px ;
+margin-bottom:100px ;
+font-family:arial,sans-serif;
+border: dotted;
+}
+header{
+	background-color: #afeeee;
+	color: white;
+	padding: 20px;
+	text-align:center ;
+}
+
+.grid {background-color: dimgrey;
+	display: grid;
+	grid-template-columns:auto auto ;
+	grid-template-rows:2fr, 1fr;
+	grid-template-areas:; 
+	gap: 15px;
+	padding: 15px;
+	margin-left: 150px;
+	margin-right: 150px;
+	margin-top: 100px;
+	margin-bottom: 100px;
+	
+
+	
+}
+.div grid {
+	background-color: whitesmoke;
+	padding: 15px;
+	border-radius: 30px;
+
+	}
+	h1{border: 3px dotted skyblue;
+		margin-top: 0;
+		color: #228B22;
+	}
+	p{
+		background-color: skyblue;
+		border-radius: 20px;
+		border: 3px solid;
+		display: grid;
+	}
